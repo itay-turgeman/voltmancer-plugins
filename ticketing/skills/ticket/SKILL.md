@@ -1,6 +1,6 @@
 ---
 name: ticket
-description: Mint a board ticket from the live session — expands a one-liner into a context-rich card via ~/atlas-hq/bin/hq-ticket and replies with the new id. Use when Itay says "/ticket <one-liner>", "ticket this", "mint a ticket for X", "make that a ticket", or when the session surfaces follow-up work worth tracking (bug found mid-session, scope too big for now, "later"). Resolves the right board from the current repo (sentry→SY, reaper→RP, lola→LO, ~/atlas/ios→OR, otherwise→HQ).
+description: Mint a board ticket from the live session — expands a one-liner into a context-rich card via ~/atlas-hq/bin/hq-ticket and replies with the new id. Use when Itay says "/ticket <one-liner>", "ticket this", "mint a ticket for X", "make that a ticket", or when the session surfaces follow-up work worth tracking (bug found mid-session, scope too big for now, "later"). Resolves the right board from the current repo (sentry→SY, reaper→RP, otherwise→HQ; the LO and OR boards are retired).
 ---
 
 # /ticket — session context → board card, zero CLI for Itay
@@ -17,8 +17,6 @@ minting, and the reply. He never types a command.
 |--------------------|-----------|--------|
 | `~/sentry` | `sentry` | SY |
 | `~/reaper` | `reaper` | RP |
-| `~/lola` | `lola` | LO |
-| `~/atlas/ios` (cwd under it) | `orb` | OR |
 | `~/atlas` (life-admin heads) | `hydra` | HY |
 | `~/atlas-hq`, anywhere else, or unclear | `hq` | HQ |
 
